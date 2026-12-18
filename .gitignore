@@ -1,0 +1,17 @@
+# Python virtual environment
+venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Raw and processed datasets
+*.csv
+*.parquet
+*.snappy.parquet
+
+# Temporary files
+*.log
+.DS_Store
+.env
+*.pem
