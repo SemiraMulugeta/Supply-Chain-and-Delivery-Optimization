@@ -15,3 +15,5 @@ __pycache__/
 .DS_Store
 .env
 *.pem
+# Week 4 trained machine learning models
+Week 4/models/*.joblib
